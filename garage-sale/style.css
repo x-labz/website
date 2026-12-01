@@ -123,7 +123,8 @@ h1 { margin: 0; font-size: clamp(42px, 7vw, 88px); line-height: .95; letter-spac
   min-height: 44px; padding: 0 18px; border-radius: 999px; font-weight: 600; text-decoration: none;
 }
 .lbl-short { display: none; }
-.btn--line { white-space: nowrap; }
+.btn--line { align-self: stretch; padding: 8px 14px; border-radius: 22px; line-height: 1.25; text-align: center; }
+.btn--line svg { flex: 0 0 auto; }
 .btn--line { margin-top: 8px; border: 2px solid var(--ink); font-size: 15px; }
 .btn--line:hover { background: var(--ink); color: var(--ground); }
 .btn--solid { min-height: 48px; padding: 0 24px; background: var(--ink); color: var(--ground); }
@@ -181,7 +182,7 @@ h1 { margin: 0; font-size: clamp(42px, 7vw, 88px); line-height: .95; letter-spac
   .prices { margin-top: 2px; gap: 8px; }
   .price { font-size: 18px; padding: 2px 10px; }
   .was { font-size: 14px; }
-  .btn--line { margin-top: 4px; align-self: flex-start; font-size: 14px; padding: 0 14px; }
+  .btn--line { margin-top: 4px; align-self: flex-start; font-size: 14px; padding: 0 14px; white-space: nowrap; }
 
   .how { margin-top: 40px; padding: 20px; }
   .how h2 { font-size: 24px; }
