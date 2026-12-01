@@ -102,6 +102,11 @@ h1 { margin: 0; font-size: clamp(42px, 7vw, 88px); line-height: .95; letter-spac
 .cat { margin: 0; font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
 .body h2 { margin: 0; font-size: 21px; line-height: 1.2; }
 .desc { margin: 0; font-size: 15px; color: var(--ink-2); flex-grow: 1; }
+.ship { display: flex; align-items: center; gap: 6px; margin: 0; font-size: 13px; font-weight: 600; color: var(--ink-2); }
+.ship svg { flex: 0 0 auto; stroke-width: 1.8; }
+.opts { margin: 12px 0 0; padding-left: 20px; color: var(--ink-2); }
+.opts li { margin-bottom: 6px; }
+.opts strong { color: var(--ink); }
 .prices { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px; margin: 6px 0 0; }
 .price { display: inline-block; padding: 4px 12px; background: var(--accent); color: var(--ink); font-weight: 700; font-size: 22px; border-radius: 8px; }
 .was { font-size: 15px; color: var(--ink-3); }
