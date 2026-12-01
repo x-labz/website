@@ -277,7 +277,7 @@
           <h1>Jó cuccok, korrekt áron.</h1>
           <p class="lead">Dolgok, amiket már nem használok, mind fent vannak a Facebook Marketplace-en.</p>
         </div>
-        <p class="counter"><strong>7</strong> <span>termék eladó most</span></p>
+        <p class="counter" aria-live="polite"><strong id="count">7</strong> <span>eladó termék</span></p>
       </section>
 
       <div class="chips" role="group" aria-label="Szűrés kategória szerint">
@@ -419,13 +419,21 @@
     (function () {
       var chips = document.querySelectorAll('.chip');
       var cards = document.querySelectorAll('.card');
+      var count = document.getElementById('count');
+      function recount() {
+        var n = 0;
+        cards.forEach(function (card) { if (!card.hidden) n++; });
+        count.textContent = n;
+      }
       chips.forEach(function (c) {
         c.addEventListener('click', function () {
           var f = c.getAttribute('data-filter');
           chips.forEach(function (o) { o.setAttribute('aria-pressed', String(o === c)); });
           cards.forEach(function (card) { card.hidden = f !== 'all' && card.getAttribute('data-cat') !== f; });
+          recount();
         });
       });
+      recount();
       var sw = document.querySelector('.lang');
       sw.addEventListener('click', function () {
         try { localStorage.setItem('language', sw.getAttribute('data-lang')); } catch (e) {}
