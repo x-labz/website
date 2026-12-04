@@ -2,16 +2,128 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.x-labz.net/garage-sale/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.x-labz.net/garage-sale/"/>
     <xhtml:link rel="alternate" hreflang="hu" href="https://www.x-labz.net/garage-sale/hu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.x-labz.net/garage-sale/"/>
   </url>
   <url>
     <loc>https://www.x-labz.net/garage-sale/hu/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.x-labz.net/garage-sale/"/>
     <xhtml:link rel="alternate" hreflang="hu" href="https://www.x-labz.net/garage-sale/hu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.x-labz.net/garage-sale/"/>
+  </url>
+  <url>
+    <loc>https://www.x-labz.net/garage-sale/used-lego-technic-mindstorms-sets/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.x-labz.net/garage-sale/used-lego-technic-mindstorms-sets/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://www.x-labz.net/garage-sale/hu/hasznalt-lego-technic-mindstorms-szettek/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.x-labz.net/garage-sale/used-lego-technic-mindstorms-sets/"/>
+  </url>
+  <url>
+    <loc>https://www.x-labz.net/garage-sale/hu/hasznalt-lego-technic-mindstorms-szettek/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.x-labz.net/garage-sale/used-lego-technic-mindstorms-sets/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://www.x-labz.net/garage-sale/hu/hasznalt-lego-technic-mindstorms-szettek/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.x-labz.net/garage-sale/used-lego-technic-mindstorms-sets/"/>
+  </url>
+  <url>
+    <loc>https://www.x-labz.net/garage-sale/lego-technic-8046-helicopter-used/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.x-labz.net/garage-sale/lego-technic-8046-helicopter-used/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://www.x-labz.net/garage-sale/hu/lego-technic-8046-helikopter-hasznalt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.x-labz.net/garage-sale/lego-technic-8046-helicopter-used/"/>
+  </url>
+  <url>
+    <loc>https://www.x-labz.net/garage-sale/hu/lego-technic-8046-helikopter-hasznalt/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.x-labz.net/garage-sale/lego-technic-8046-helicopter-used/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://www.x-labz.net/garage-sale/hu/lego-technic-8046-helikopter-hasznalt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.x-labz.net/garage-sale/lego-technic-8046-helicopter-used/"/>
+  </url>
+  <url>
+    <loc>https://www.x-labz.net/garage-sale/lego-technic-42022-hot-rod-used/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.x-labz.net/garage-sale/lego-technic-42022-hot-rod-used/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://www.x-labz.net/garage-sale/hu/lego-technic-42022-hot-rod-hasznalt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.x-labz.net/garage-sale/lego-technic-42022-hot-rod-used/"/>
+  </url>
+  <url>
+    <loc>https://www.x-labz.net/garage-sale/hu/lego-technic-42022-hot-rod-hasznalt/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.x-labz.net/garage-sale/lego-technic-42022-hot-rod-used/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://www.x-labz.net/garage-sale/hu/lego-technic-42022-hot-rod-hasznalt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.x-labz.net/garage-sale/lego-technic-42022-hot-rod-used/"/>
+  </url>
+  <url>
+    <loc>https://www.x-labz.net/garage-sale/lego-mindstorms-nxt-2-0-used/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.x-labz.net/garage-sale/lego-mindstorms-nxt-2-0-used/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://www.x-labz.net/garage-sale/hu/lego-mindstorms-nxt-2-0-hasznalt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.x-labz.net/garage-sale/lego-mindstorms-nxt-2-0-used/"/>
+  </url>
+  <url>
+    <loc>https://www.x-labz.net/garage-sale/hu/lego-mindstorms-nxt-2-0-hasznalt/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.x-labz.net/garage-sale/lego-mindstorms-nxt-2-0-used/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://www.x-labz.net/garage-sale/hu/lego-mindstorms-nxt-2-0-hasznalt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.x-labz.net/garage-sale/lego-mindstorms-nxt-2-0-used/"/>
+  </url>
+  <url>
+    <loc>https://www.x-labz.net/garage-sale/dip-bar-fitness-station-used/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.x-labz.net/garage-sale/dip-bar-fitness-station-used/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://www.x-labz.net/garage-sale/hu/tolodzkodo-dip-fitnesz-allvany-hasznalt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.x-labz.net/garage-sale/dip-bar-fitness-station-used/"/>
+  </url>
+  <url>
+    <loc>https://www.x-labz.net/garage-sale/hu/tolodzkodo-dip-fitnesz-allvany-hasznalt/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.x-labz.net/garage-sale/dip-bar-fitness-station-used/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://www.x-labz.net/garage-sale/hu/tolodzkodo-dip-fitnesz-allvany-hasznalt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.x-labz.net/garage-sale/dip-bar-fitness-station-used/"/>
+  </url>
+  <url>
+    <loc>https://www.x-labz.net/garage-sale/oxelo-inline-skates-size-40-used/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.x-labz.net/garage-sale/oxelo-inline-skates-size-40-used/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://www.x-labz.net/garage-sale/hu/oxelo-gorkorcsolya-40-es-hasznalt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.x-labz.net/garage-sale/oxelo-inline-skates-size-40-used/"/>
+  </url>
+  <url>
+    <loc>https://www.x-labz.net/garage-sale/hu/oxelo-gorkorcsolya-40-es-hasznalt/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.x-labz.net/garage-sale/oxelo-inline-skates-size-40-used/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://www.x-labz.net/garage-sale/hu/oxelo-gorkorcsolya-40-es-hasznalt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.x-labz.net/garage-sale/oxelo-inline-skates-size-40-used/"/>
+  </url>
+  <url>
+    <loc>https://www.x-labz.net/garage-sale/hand-woven-wool-kilim-rug-used/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.x-labz.net/garage-sale/hand-woven-wool-kilim-rug-used/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://www.x-labz.net/garage-sale/hu/kezi-szovesu-gyapju-kilim-szonyeg-hasznalt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.x-labz.net/garage-sale/hand-woven-wool-kilim-rug-used/"/>
+  </url>
+  <url>
+    <loc>https://www.x-labz.net/garage-sale/hu/kezi-szovesu-gyapju-kilim-szonyeg-hasznalt/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.x-labz.net/garage-sale/hand-woven-wool-kilim-rug-used/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://www.x-labz.net/garage-sale/hu/kezi-szovesu-gyapju-kilim-szonyeg-hasznalt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.x-labz.net/garage-sale/hand-woven-wool-kilim-rug-used/"/>
+  </url>
+  <url>
+    <loc>https://www.x-labz.net/garage-sale/siemens-ssb161-05hf-valve-actuator-new/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.x-labz.net/garage-sale/siemens-ssb161-05hf-valve-actuator-new/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://www.x-labz.net/garage-sale/hu/siemens-ssb161-05hf-szelepmozgato-motor-uj/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.x-labz.net/garage-sale/siemens-ssb161-05hf-valve-actuator-new/"/>
+  </url>
+  <url>
+    <loc>https://www.x-labz.net/garage-sale/hu/siemens-ssb161-05hf-szelepmozgato-motor-uj/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.x-labz.net/garage-sale/siemens-ssb161-05hf-valve-actuator-new/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://www.x-labz.net/garage-sale/hu/siemens-ssb161-05hf-szelepmozgato-motor-uj/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.x-labz.net/garage-sale/siemens-ssb161-05hf-valve-actuator-new/"/>
   </url>
 </urlset>
