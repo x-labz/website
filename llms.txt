@@ -1,0 +1,20 @@
+# x-labz.net
+
+Personal site of Damján Szabolcs, a software architect who designs and builds systems from requirements to go-live, and helps development teams work with AI tools. The home page is in English and Hungarian.
+
+## Services
+
+- Teaches and supports developers and testers in using AI tools day to day.
+- Software solutions: requirements analysis, implementation plans, building the system, supporting the test process, go-live.
+- Regression tests for existing systems, at unit, integration and end-to-end level.
+
+## Pages
+
+- [Home](https://www.x-labz.net/): the profile and services above, with an EN/HU switch.
+- [Garage sale](https://www.x-labz.net/garage-sale/): used things for sale (LEGO Technic and Mindstorms, a dip bar, inline skates, a kilim rug and a few others). To buy something, send a message on Facebook Marketplace: each item links to its listing, and [all listings](https://www.facebook.com/marketplace/profile/100000229516664/) are in one place. There is no other way to buy. Prices are in forints. Pickup is in Csömör, or Foxpost to a parcel locker in Hungary. Items are sold as is, no returns. The list changes, so check the page for what is still there.
+- [Garázsvásár](https://www.x-labz.net/garage-sale/hu/): the same page in Hungarian.
+
+## Elsewhere
+
+- [LinkedIn](https://www.linkedin.com/in/1-800-szabolcs-damjan/)
+- [Medium](https://damjansz.medium.com/)
