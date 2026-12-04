@@ -56,11 +56,13 @@
     })();
   </script>
   <style>
+    html:not([data-i18n-ready]) #hero-title,
     html:not([data-i18n-ready]) #hero-intro,
     html:not([data-i18n-ready]) #about-role,
     html:not([data-i18n-ready]) #about-link-linkedin,
     html:not([data-i18n-ready]) #about-link-medium,
     html:not([data-i18n-ready]) #about-link-contact,
+    html:not([data-i18n-ready]) #services-title,
     html:not([data-i18n-ready]) [id^="service-item"],
     html:not([data-i18n-ready]) [id^="service-desc"],
     html:not([data-i18n-ready]) #footer-text {
@@ -111,6 +113,7 @@
   <main class="container">
     <!-- Hero Section -->
     <section class="hero">
+      <h1 id="hero-title">Damján Szabolcs, szoftverarchitekt</h1>
       <p id="hero-intro"><strong>Szoftverarchitektként</strong> rendszereket tervezek és implementálok az üzleti követelmény elemzéstől, a megvalósításon át az élesüzemig. Fejlesztőcsapatokat támogatok az <strong>AI-transzformációban</strong>, AI-alapú fejlesztési és tesztelési munkafolyamatokat alakítok ki és oktatok.</p>
     </section>
 
@@ -130,7 +133,7 @@
 
     <!-- Services Section -->
     <section>
- 
+      <h2 id="services-title">Szolgáltatások</h2>
       <div class="services-grid">
         <div class="service-item">
           <h3 id="service-item1">AI támogatott munkafolyamatok</h3>
@@ -152,7 +155,7 @@
 
   <!-- Footer -->
   <footer>
-    <p id="footer-text">©2025 x-labz.net</p>
+    <p id="footer-text">©2026 x-labz.net</p>
   </footer>
 
   <!-- Application Script -->

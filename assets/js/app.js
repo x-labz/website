@@ -13,18 +13,20 @@ i18next.init({
         "nav.services": "Services",
         "nav.contact": "Contact",
 
+        "hero.title": "Damján Szabolcs, software architect",
         "hero.intro": "<strong>As a software architect</strong>, I design and implement systems from business requirements analysis through development to go-live. I support development teams in <strong>AI transformation</strong>, designing and teaching AI-powered development and testing workflows.",
         "about.role": "Software Architect",
         "about.linkedin": "LinkedIn profile",
         "about.medium": "Publications",
         "about.contact": "info@x-labz.net",
+        "services.title": "Services",
         "services.item1": "AI-assisted Workflows",
         "services.desc1": "I teach and support developers and testers in the effective use of AI tools.",
         "services.item2": "Software Solutions",
         "services.desc2": "Requirements analysis, implementation plans, system development, testing process support, go-live deployment.",
         "services.item3": "Testing Existing Systems",
         "services.desc3": "Generating regression tests for existing systems. At unit, integration and end-to-end levels.",
-        "footer": "©2025 x-labz.net"
+        "footer": "©2026 x-labz.net"
       }
     },
     hu: {
@@ -34,19 +36,21 @@ i18next.init({
         "nav.services": "Szolgáltatások",
         "nav.contact": "Kapcsolat",
 
+        "hero.title": "Damján Szabolcs, szoftverarchitekt",
         "hero.intro": "<strong>Szoftverarchitektként</strong> rendszereket tervezek és implementálok az üzleti követelmény elemzéstől, a megvalósításon át az élesüzemig. Fejlesztőcsapatokat támogatok az <strong>AI-transzformációban</strong>, AI-alapú fejlesztési és tesztelési munkafolyamatokat alakítok ki és oktatok.",
 
         "about.role": "Szoftverarchitekt",
         "about.linkedin": "LinkedIn profil",
         "about.medium": "Publikációk",
         "about.contact": "info@x-labz.net",
+        "services.title": "Szolgáltatások",
         "services.item1": "AI támogatott munkafolyamatok",
         "services.desc1": "Fejlesztőket és tesztelőket oktatok és támogatok az AI eszközök hatékony használatában.",
         "services.item2": "Szoftvermegoldások",
         "services.desc2": "Követelmény elemzés, implementációs tervek, rendszerek megvalósítása, tesztelési folyamatok támogatása, éles üzembe helyezés.",
         "services.item3": "Meglévő rendszerek tesztelése",
         "services.desc3": "Regressziós tesztek előállítása meglévő rendszerekhez. Unit, integrációs és end-to-end szinteken.",
-        "footer": "©2025 x-labz.net"
+        "footer": "©2026 x-labz.net"
       }
     }
   }
@@ -147,6 +151,7 @@ function updateContent() {
   updateElement('about-link-contact', 'about.contact');
 
   // Update services section
+  updateElement('services-title', 'services.title');
   updateElement('service-item1', 'services.item1');
   updateElement('service-desc1', 'services.desc1');
   updateElement('service-item2', 'services.item2');

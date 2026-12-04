@@ -195,6 +195,10 @@ section h2 {
   margin-bottom: 1rem;
 }
 
+#services-title {
+  text-align: center;
+}
+
 section p {
   color: var(--text-secondary);
   line-height: 1.6;
