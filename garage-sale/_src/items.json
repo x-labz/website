@@ -152,6 +152,112 @@
     }
   },
   {
+    "key": "imu",
+    "cat": "toys",
+    "mp": "https://www.facebook.com/marketplace/item/1195834636720645/",
+    "price": 10000,
+    "ship": 2000,
+    "condition": "new",
+    "brand": "mindsensors",
+    "mpn": "AbsoluteIMU-ACG",
+    "slug": {
+      "en": "mindsensors-absoluteimu-acg-nxt-ev3-sensor-new",
+      "hu": "mindsensors-absoluteimu-acg-nxt-ev3-szenzor-uj"
+    },
+    "name": {
+      "en": "mindsensors AbsoluteIMU-ACG sensor for LEGO NXT/EV3",
+      "hu": "mindsensors AbsoluteIMU-ACG szenzor LEGO NXT/EV3-hoz"
+    },
+    "label": {
+      "en": "mindsensors AbsoluteIMU-ACG sensor for LEGO NXT/EV3",
+      "hu": "mindsensors AbsoluteIMU-ACG szenzor LEGO NXT/EV3-hoz"
+    },
+    "catlabel": {
+      "en": "LEGO & toys",
+      "hu": "LEGO és játék"
+    },
+    "desc": {
+      "en": "Gyroscope, accelerometer and compass in one sensor for LEGO Mindstorms NXT and EV3.",
+      "hu": "Giroszkóp, gyorsulásmérő és iránytű egy szenzorban LEGO Mindstorms NXT-hez és EV3-hoz."
+    },
+    "lead": {
+      "en": "New mindsensors AbsoluteIMU-ACG sensor for LEGO Mindstorms NXT and EV3, in its original packaging, with an NXT/EV3 cable.",
+      "hu": "Új mindsensors AbsoluteIMU-ACG szenzor LEGO Mindstorms NXT-hez és EV3-hoz, eredeti csomagolásban, NXT/EV3 kábellel."
+    },
+    "facts": {
+      "en": [
+        "3-axis digital gyroscope",
+        "3-axis accelerometer with selectable sensitivity",
+        "Tilt-compensated compass (magnetic heading)",
+        "Digital I2C sensor, plugs into any NXT or EV3 sensor port",
+        "Drivers, EV3 block and user guide on the maker's website"
+      ],
+      "hu": [
+        "3 tengelyes digitális giroszkóp",
+        "3 tengelyes gyorsulásmérő, több választható érzékenységgel",
+        "Dőléskompenzált iránytű (mágneses irány)",
+        "Digitális I2C szenzor, bármelyik NXT / EV3 szenzor portra csatlakoztatható",
+        "Driver, EV3 blokk és felhasználói kézikönyv a gyártó oldalán"
+      ]
+    },
+    "alt": {
+      "en": "New mindsensors AbsoluteIMU-ACG sensor, a red octagonal board with its cable, next to its labelled bag",
+      "hu": "Új mindsensors AbsoluteIMU-ACG szenzor: piros nyolcszögletű panel a kábelével, mellette a feliratos tasak"
+    }
+  },
+  {
+    "key": "gyro",
+    "cat": "toys",
+    "mp": "https://www.facebook.com/marketplace/item/1478302127607276/",
+    "price": 6000,
+    "ship": 2000,
+    "condition": "used_like_new",
+    "brand": "HiTechnic",
+    "mpn": "NGY1044",
+    "slug": {
+      "en": "hitechnic-nxt-gyro-sensor-ngy1044-used",
+      "hu": "hitechnic-nxt-giroszkop-szenzor-ngy1044-hasznalt"
+    },
+    "name": {
+      "en": "HiTechnic NXT Gyro Sensor (NGY1044)",
+      "hu": "HiTechnic NXT giroszkóp szenzor (NGY1044)"
+    },
+    "label": {
+      "en": "HiTechnic NXT Gyro Sensor (NGY1044)",
+      "hu": "HiTechnic NXT giroszkóp szenzor (NGY1044)"
+    },
+    "catlabel": {
+      "en": "LEGO & toys",
+      "hu": "LEGO és játék"
+    },
+    "desc": {
+      "en": "HiTechnic gyro sensor for LEGO Mindstorms NXT, in its original box.",
+      "hu": "HiTechnic giroszkóp szenzor LEGO Mindstorms NXT-hez, eredeti dobozban."
+    },
+    "lead": {
+      "en": "Used HiTechnic NXT Gyro Sensor (NGY1044) for LEGO Mindstorms NXT in like-new condition, in its original box.",
+      "hu": "Használt, újszerű állapotú HiTechnic giroszkóp szenzor (NGY1044) LEGO Mindstorms NXT-hez, eredeti dobozában."
+    },
+    "facts": {
+      "en": [
+        "Measures rotation on 1 axis, up to ±360°/s",
+        "Plugs into any sensor port with a standard NXT cable",
+        "Ideal for self-balancing (Segway) robots and precise turns",
+        "Works in NXT-G, NXC, RobotC and LabVIEW, no extra driver needed"
+      ],
+      "hu": [
+        "1 tengelyes forgási sebesség mérés, ±360°/s",
+        "Szabványos NXT szenzorkábellel bármelyik szenzor portra csatlakoztatható",
+        "Ideális önegyensúlyozó (Segway) robotokhoz és pontos fordulásokhoz",
+        "NXT-G, NXC, RobotC és LabVIEW környezetben programozható, külön driver nélkül"
+      ]
+    },
+    "alt": {
+      "en": "Used HiTechnic NXT Gyro Sensor in front of its original box on a wooden table",
+      "hu": "Használt HiTechnic NXT giroszkóp szenzor az eredeti dobozával egy fa asztalon"
+    }
+  },
+  {
     "key": "dipbar",
     "cat": "sport",
     "mp": "https://www.facebook.com/marketplace/item/1378839247301253/",
