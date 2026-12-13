@@ -7,7 +7,7 @@ The two listing pages are edited by hand. This script only updates their date an
 """
 import hashlib, html, json, pathlib, re
 
-UPDATED = "2026-12-04"  # shown on every page and in the sitemap, change it when the content changes
+UPDATED = "2026-12-13"  # shown on every page and in the sitemap, change it when the content changes
 
 SRC = pathlib.Path(__file__).resolve().parent
 OUT = SRC.parent
