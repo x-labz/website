@@ -100,62 +100,6 @@
     }
   },
   {
-    "key": "nxt",
-    "cat": "toys",
-    "mp": "https://www.facebook.com/marketplace/item/1588846813009883/",
-    "price": 60000,
-    "ship": 4000,
-    "condition": "used_like_new",
-    "brand": "LEGO",
-    "mpn": "8547",
-    "slug": {
-      "en": "lego-mindstorms-nxt-2-0-used",
-      "hu": "lego-mindstorms-nxt-2-0-hasznalt"
-    },
-    "name": {
-      "en": "LEGO Mindstorms NXT 2.0 + 2 sensors",
-      "hu": "LEGO Mindstorms NXT 2.0 + 2 szenzor"
-    },
-    "label": {
-      "en": "LEGO Mindstorms NXT 2.0 + 2 sensors",
-      "hu": "LEGO Mindstorms NXT 2.0 + 2 szenzor"
-    },
-    "catlabel": {
-      "en": "LEGO & toys",
-      "hu": "LEGO és játék"
-    },
-    "desc": {
-      "en": "LEGO Mindstorms NXT 2.0 robotics kit with box and user guide, plus HiTechnic gyro and mindsensors IMU sensors.",
-      "hu": "LEGO Mindstorms NXT 2.0 robotkészlet dobozzal és útmutatóval, HiTechnic giroszkóp és mindsensors IMU szenzorral."
-    },
-    "lead": {
-      "en": "Used LEGO Mindstorms NXT 2.0 kit (8547), like new, in its box, with HiTechnic gyro and mindsensors IMU sensors.",
-      "hu": "Használt, újszerű LEGO Mindstorms NXT 2.0 (8547) szett dobozában, HiTechnic giroszkóp és mindsensors IMU szenzorral."
-    },
-    "facts": {
-      "en": [
-        "Very little used",
-        "Complete, checked twice",
-        "Every electronic part works",
-        "Original instructions and the accessories shown in the photo",
-        "HiTechnic NXT Gyro Sensor (NGY1044), used, like new, in its box",
-        "mindsensors AbsoluteIMU-ACG sensor (gyroscope, accelerometer, compass), new, with cable"
-      ],
-      "hu": [
-        "Nagyon keveset használt",
-        "Hiánytalan, kétszer ellenőrizve",
-        "Minden elektronikus alkatrész működik",
-        "Eredeti leírással és a képen látható kiegészítőkkel",
-        "HiTechnic NXT giroszkóp szenzor (NGY1044), használt, újszerű, eredeti dobozában",
-        "mindsensors AbsoluteIMU-ACG szenzor (giroszkóp, gyorsulásmérő, iránytű), új, kábellel"
-      ]
-    },
-    "alt": {
-      "en": "Used LEGO Mindstorms NXT 2.0 kit: the box, manuals and bags of parts laid out on a wooden floor",
-      "hu": "Használt LEGO Mindstorms NXT 2.0 szett: a doboz, kézikönyvek és zacskónyi alkatrész a parkettán"
-    }
-  },
-  {
     "key": "dipbar",
     "cat": "sport",
     "mp": "https://www.facebook.com/marketplace/item/1378839247301253/",

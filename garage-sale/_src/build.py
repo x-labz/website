@@ -7,7 +7,7 @@ The two listing pages are edited by hand. This script only updates their date an
 """
 import hashlib, html, json, pathlib, re
 
-UPDATED = "2026-12-13"  # shown on every page and in the sitemap, change it when the content changes
+UPDATED = "2026-12-15"  # shown on every page and in the sitemap, change it when the content changes
 
 SRC = pathlib.Path(__file__).resolve().parent
 OUT = SRC.parent
@@ -18,7 +18,7 @@ ITEMS = json.loads((SRC / "items.json").read_text(encoding="utf-8"))
 esc = html.escape
 
 LEGO = {
-    "keys": ["lego8046", "lego42022", "nxt"],
+    "keys": ["lego8046", "lego42022"],
     "slug": {"en": "used-lego-technic-mindstorms-sets", "hu": "hasznalt-lego-technic-mindstorms-szettek"},
     "crumb": {"en": "LEGO sets", "hu": "LEGO szettek"},
     "title": {"en": "Used LEGO Technic & Mindstorms sets for sale in Hungary",
@@ -26,23 +26,21 @@ LEGO = {
     "h1": {"en": "Used LEGO Technic and Mindstorms sets for sale in Hungary",
            "hu": "Használt LEGO Technic és Mindstorms szettek eladók Csömörön"},
     "lead": {
-        "en": "Three LEGO sets for sale in Csömör: Technic 8046 Helicopter, Technic 42022 Hot Rod and Mindstorms NXT 2.0. "
+        "en": "Two LEGO sets for sale in Csömör: Technic 8046 Helicopter and Technic 42022 Hot Rod. "
               "Prices start at {low}. Pick one up in person or get it by Foxpost.",
-        "hu": "Három LEGO szett eladó Csömörön: Technic 8046 helikopter, Technic 42022 Hot Rod és Mindstorms NXT 2.0. "
+        "hu": "Két LEGO szett eladó Csömörön: Technic 8046 helikopter és Technic 42022 Hot Rod. "
               "Az árak {low}-tól indulnak. Személyesen átvehető, vagy Foxposttal küldöm.",
     },
     "meta": {
-        "en": "Used, complete LEGO sets for sale in Csömör: Technic 8046 Helicopter, Technic 42022 Hot Rod, Mindstorms NXT 2.0. From {low}.",
-        "hu": "Használt, hiánytalan LEGO szettek eladók Csömörön: Technic 8046 helikopter, Technic 42022 Hot Rod, Mindstorms NXT 2.0.",
+        "en": "Used, complete LEGO sets for sale in Csömör: Technic 8046 Helicopter and Technic 42022 Hot Rod. From {low}.",
+        "hu": "Használt, hiánytalan LEGO szettek eladók Csömörön: Technic 8046 helikopter és Technic 42022 Hot Rod.",
     },
     "notes_h": {"en": "Buying a used LEGO set", "hu": "Használt LEGO szett vásárlása"},
     "notes": {
-        "en": ["All three sets are very little used and complete (checked twice), with the original box and instructions. "
-               "Every electronic part of the Mindstorms NXT 2.0 works.",
+        "en": ["Both sets are very little used and complete (checked twice), with the original box and instructions.",
                "Message me on Facebook Marketplace from the listing linked on each set's page, and we agree on pickup or Foxpost.",
                "Pickup in Csömör is free. Foxpost postage is shown on each set, and I post it after payment. Sold as is, no returns."],
-        "hu": ["Mindhárom szett nagyon keveset használt és hiánytalan (kétszer ellenőrizve), eredeti dobozzal és leírással. "
-               "A Mindstorms NXT 2.0 minden elektronikus alkatrésze működik.",
+        "hu": ["Mindkét szett nagyon keveset használt és hiánytalan (kétszer ellenőrizve), eredeti dobozzal és leírással.",
                "Írjon a Marketplace-en a szett oldalán linkelt hirdetés alatt, és megbeszéljük az átvételt vagy a Foxpostot.",
                "A csömöri átvétel ingyenes. A Foxpost postaköltség minden szettnél látható, a csomagot fizetés után adom fel. "
                "Visszavétel nincs, a szettek a jelenlegi állapotukban kerülnek eladásra."],
